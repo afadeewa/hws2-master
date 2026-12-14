@@ -1,0 +1,63 @@
+.friendMessage {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 20px;
+}
+
+.friendImageAndText {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+    gap: 12px;
+}
+
+.friendImageAndText img {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.friendText {
+    background: #F5F7FB;
+    color: #000;
+    border-radius: 10px 10px 10px 0;
+    padding: 8px 16px;
+    max-width: 420px;
+    position: relative;
+    text-align: left;
+}
+
+/* Хвостик слева снизу */
+.friendText::after {
+    content: '';
+    position: absolute;
+    left: -10px;
+    bottom: 0;
+    width: 0;
+    height: 0;
+    border-top: 12px solid #F5F7FB;
+    border-left: 12px solid transparent;
+}
+
+.friendName {
+    font-weight: 600;
+    font-size: 16px;
+    margin-bottom: 4px;
+}
+
+.friendMessageText {
+    margin: 0;
+    font-family: inherit;
+    font-size: 14px;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+
+.friendTime {
+    font-size: 10px;
+    color: #000;
+    margin-top: 4px;
+    margin-left: 60px; /* сдвигаем время под аватар */
+}
