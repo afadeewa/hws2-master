@@ -1,11 +1,20 @@
 .App {
-    --header_height: 60px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px 40px;
+    box-sizing: border-box;
 }
 
 .hw {
-
+    padding-bottom: 20px;
+    border-bottom: 1px solid #E5E5E5;
+    margin-bottom: 20px;
 }
 
 .hwTitle {
-
+    font-weight: 700;
+    font-size: 22px;
+    padding: 20px 0 12px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #E5E5E5;
 }
