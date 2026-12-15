@@ -1,17 +1,17 @@
 {
   "files": {
-    "main.css": "/hws2-master/static/css/main.a7e60e46.css",
-    "main.js": "/hws2-master/static/js/main.d6db58a5.js",
+    "main.css": "/hws2-master/static/css/main.c558ec7f.css",
+    "main.js": "/hws2-master/static/js/main.69693a5e.js",
     "static/js/787.67f55d8d.chunk.js": "/hws2-master/static/js/787.67f55d8d.chunk.js",
     "static/media/my-avatar.png": "/hws2-master/static/media/my-avatar.5e6c99b5c1781da7182d.png",
     "static/media/avatar.png": "/hws2-master/static/media/avatar.d947cb9d0d13765666b6.png",
     "index.html": "/hws2-master/index.html",
-    "main.a7e60e46.css.map": "/hws2-master/static/css/main.a7e60e46.css.map",
-    "main.d6db58a5.js.map": "/hws2-master/static/js/main.d6db58a5.js.map",
+    "main.c558ec7f.css.map": "/hws2-master/static/css/main.c558ec7f.css.map",
+    "main.69693a5e.js.map": "/hws2-master/static/js/main.69693a5e.js.map",
     "787.67f55d8d.chunk.js.map": "/hws2-master/static/js/787.67f55d8d.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.a7e60e46.css",
-    "static/js/main.d6db58a5.js"
+    "static/css/main.c558ec7f.css",
+    "static/js/main.69693a5e.js"
   ]
 }
